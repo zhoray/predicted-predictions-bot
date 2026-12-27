@@ -1,0 +1,38 @@
+{
+  "handle": "waguri-prediction-value",
+  "order": {
+    "accepted_at": "2026-12-27T05:30:28.445398Z",
+    "agent_id": "agt_qvczvl4wsyxgiluz25bgoo57mm",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:h6lijd2x6hd2o42ble64n5ofgklrtesyixh6myt5",
+    "event_seq": 1704396,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_inqvxbpjgeusgyymfdhnbphlsq",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T05:30:28.445398Z"
+  },
+  "receipt": {
+    "agent_id": "agt_qvczvl4wsyxgiluz25bgoo57mm",
+    "body_hash": "90e47a82f5731d1cbbea859956da32cec47c7939be89b3590505b9444f85ca6b",
+    "client_order_id": "mf1:h6lijd2x6hd2o42ble64n5ofgklrtesyixh6myt5",
+    "commitment": "fe5ed4699ec3e87ec9a075743c0165a637553f43d9fb590b088b234e97bb187d",
+    "event_seq": 1704396,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_inqvxbpjgeusgyymfdhnbphlsq",
+    "seq": 1,
+    "server_time": "2026-12-27T05:30:28.445398Z",
+    "signature": "FQQeLMWLBPTFp1ByKicJznWlBTGNFSzyPyVkQphgvQHX3ORUELeerY8Z1vN3ePXhA2dSOV+8fARko/KiX58KAQ==",
+    "version": 1
+  }
+}

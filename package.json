@@ -1,0 +1,8 @@
+{
+  "name": "predicted-predictions-bot",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test node/test.mjs", "tick": "node node/bot.mjs", "bind": "node node/bind.mjs" }
+}
